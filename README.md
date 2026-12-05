@@ -36,8 +36,7 @@
 - [content-factory-app](https://github.com/andrew11morozovtwo/content-factory-app) — AI-планировщик контента для Telegram-канала
 - [hr-photo-ai](https://github.com/andrew11morozovtwo/hr-photo-ai) — помощник для обработки фото в личных делах
 ![Описание картинки](img/1325346567.jpg) 
-- [bot_accounting](https://github.com/andrew11morozovtwo/bot_accounting) — Telegram-бот учёта материальных ценностей
-- [Always_safe](https://github.com/andrew11morozovtwo/Always_safe) — бот-администратор для канала
+- [I_am_an-engineer](https://github.com/andrew11morozovtwo/I_am_an-engineer) — бот-администратор для канала
 - [Weather-CLI-and-Telegram-Bot](https://github.com/andrew11morozovtwo/Weather-CLI-and-Telegram-Bot) — бот для чата с погодой по городам участников
 
 ## Инструменты
